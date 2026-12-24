@@ -1,16 +1,23 @@
-## Hi there 👋
+# Greetings, I'm CrystalH76951
 
-<!--
-**CrystalH76951/CrystalH76951** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student. Just a dev and a terminal.
 
-Here are some ideas to get you started:
+I'm a computer engineering student. Just building things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I'm into
+
+- developer tooling
+- testing
+
+## Who am I
+
+- 🔭 Currently building a Rust rewrite of something
+- 📍 Based in Berkeley
+- 🌱 Learning German and Danish
+- ⚡ Loves football and violin
+
+## Right now
+
+- 📍 Around Berkeley
+- 🧪 Exploring Python
+- 📚 Learning TypeScript and R
